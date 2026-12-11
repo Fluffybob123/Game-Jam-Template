@@ -14,6 +14,10 @@ config/name="Game Jam Project"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+SaveSystem="*uid://ci7cqmh1elcn6"
+
 [display]
 
 window/stretch/mode="canvas_items"
@@ -21,7 +25,7 @@ window/stretch/aspect="expand"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_git/plugin.cfg")
+enabled=PackedStringArray("res://addons/godot_git/plugin.cfg", "res://addons/save_system/plugin.cfg")
 
 [physics]
 
